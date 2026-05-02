@@ -1,0 +1,10 @@
+asyncpg>=0.29
+pgvector>=0.3
+pydantic>=2.7
+pydantic-settings>=2.3
+fastapi>=0.111
+uvicorn[standard]>=0.30
+openai>=1.35
+langchain-openai>=0.1
+langchain-postgres>=0.0.1
+python-dotenv>=1.0

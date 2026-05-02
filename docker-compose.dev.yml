@@ -1,0 +1,24 @@
+services:
+  db:
+    ports:
+      - "5432:5432"
+
+  api:
+    build:
+      context: .
+      dockerfile: api/Dockerfile
+      target: development
+    volumes:
+      - ./api/src:/app/src:cached
+      - ./shared:/app/shared:cached
+    command: uvicorn src.main:app --host 0.0.0.0 --port 8000 --reload
+
+  worker:
+    build:
+      context: .
+      dockerfile: worker/Dockerfile
+      target: development
+    volumes:
+      - ./worker/src:/app/src:cached
+      - ./shared:/app/shared:cached
+    command: tail -f /dev/null
