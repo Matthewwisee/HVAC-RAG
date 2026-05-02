@@ -1,0 +1,36 @@
+.env
+__pycache__/
+.venv/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+logs/
+
+# Data / artifacts
+*.csv
+*.parquet
+*.pkl
+worker/src/limble_tasks_sample.json
+
+# Test output
+.coverage
+htmlcov/
+.pytest_cache/
